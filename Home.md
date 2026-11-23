@@ -6,7 +6,7 @@
 
 GardnAIze aide un particulier à choisir des végétaux adaptés à son jardin à partir d'une **photo**, de sa **localisation** et d'un **questionnaire**. Le parcours cible est : dépôt de la photo → validation → questions et consentements → analyse visuelle → sélection de plantes compatibles → affichage des recommandations. L'édition d'une image avec les plantes proposées est une extension facultative.
 
-Le MVP E2E vise une démonstration le **15 décembre 2026**. Le code est en cours d'intégration : un service disponible ne signifie pas que toute la chaîne de recommandation est déjà opérationnelle.
+Le MVP E2E vise une démonstration le **15 décembre 2026** (soutenance de Projet Alyra pour une certification RNCP38616 bloc 3 et 5). Le code est en cours d'intégration : un service disponible ne signifie pas que toute la chaîne de recommandation est déjà opérationnelle.
 
 ## 2. Architecture
 
